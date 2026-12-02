@@ -1,10 +1,10 @@
 # DevOps Digital Notes
 
-**Student name:** [Your name]  
+**Student name:** [Jefin]  
 **Course:** DevOps Training – Git and GitHub  
-**GitHub username:** [Your GitHub username]  
-**Batch:** [Your batch]  
-**Date:** [Submission date]
+**GitHub username:** [Jefin5]  
+**Batch:** [2026]  
+**Date:** [3 December 2026]
 
 Welcome to my digital notebook for the DevOps training course. This repository contains my notes, command references, practical observations and answers from the Git and GitHub hands-on assignment.
 
