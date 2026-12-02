@@ -25,6 +25,8 @@ Welcome to my digital notebook for the DevOps training course. This repository c
 
 ## Practical Repository
 
-My hands-on Git practice repository: [git-practice](https://github.com/[your-username]/git-practice)
+My hands-on Git practice repository: [git-practice](https://github.com/Jefin5/git-practice)
 
-> Replace the placeholders above with your details and your actual GitHub repository URL.
+## My GitHub Practice
+
+I have successfully explored commits, file history and changes using GitHub.
