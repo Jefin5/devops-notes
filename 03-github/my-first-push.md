@@ -5,18 +5,18 @@
 ## Steps I followed
 
 1. I signed in to GitHub.
-2. I created a repository named `[repository name]` and selected the option to add a README file.
+2. I created a repository named `[devops-notes]` and selected the option to add a README file.
 3. I copied the repository's HTTPS URL.
 4. I opened a terminal and cloned the repository:
 
    ```bash
-   git clone https://github.com/USERNAME/REPOSITORY.git
+   git clone https://github.com/Jefin5/devops-notes.git
    ```
 
 5. I moved into the cloned folder:
 
    ```bash
-   cd REPOSITORY
+   cd devops-notes
    ```
 
 6. I checked the repository status:
@@ -25,7 +25,7 @@
    git status
    ```
 
-7. I created or edited the required files.
+7. I created the required folders and Markdown     files for my DevOps, Git and GitHub notes.
 8. I staged the changes:
 
    ```bash
@@ -35,7 +35,7 @@
 9. I committed the staged changes with a clear message:
 
    ```bash
-   git commit -m "Add initial practice notes"
+   git commit -m "Initial commit"
    ```
 
 10. I pushed the commit to GitHub:
@@ -48,10 +48,12 @@
 
 ## My practical details
 
-- Repository URL: [Paste your actual GitHub URL]
-- Branch: [For example, main]
-- Commit message: [Paste the message you used]
-- What I saw after pushing: [Describe what appeared on GitHub]
+- Repository URL: [https://github.com/Jefin5/devops-notes]
+- Branch: [main]
+- Commit message: [Initial commit]
+- What I saw after pushing: [Initial commit
+
+What I saw after pushing: My DevOps, Git and GitHub Markdown files appeared in the GitHub repository. I could also see the commit history and individual file changes.]
 
 ## What I learned
 
